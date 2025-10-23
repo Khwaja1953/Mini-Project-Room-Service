@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.dark{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+.light{
+    background-color: white;
+    color:black;
+    text-decoration: none;
+}
+.toggleTheme{
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    scale: 1.5;
+}
+.navbar{
+    display: flex;
+    justify-content:space-evenly;
+    height: 8vh;
+    align-items: center;
+}
+.navList{
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    width: 40vw;
+    align-items: center;
+    
+}
+.home{
+    height: 92vh;
+}
+.room-page{
+    height: 92vh;
+}
+.active{
+    color:rgb(255, 255, 0);
+    text-decoration: none;
+    background-color: rgb(58, 55, 55);
+    border: 1px solid rgb(58,55,55);
+    border-radius:   20px;
+    padding: 5px 10px;
+}
+.room-list{
+    display: flex;
+    gap: 10px;
+    width: 90vw;
+    margin: auto;
+    overflow:scroll;
+}
+.room-card{
+    border: 1px solid;
+    padding: 4px;
+}
+div > img{
+    height: 200px;
+    width: 300px;
+    border-radius: 5px;
+}
