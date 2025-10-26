@@ -85,7 +85,7 @@ export default function Rooms() {
   return (
     <div className={`room-page ${theme ? "light" : "dark"}`}>
       <h2>Available Rooms</h2>
-      <span onClick={()=>{setSorted(!sorted)}}>{sorted?"see by room number":"see by price"}</span>
+      <button onClick={()=>{setSorted(!sorted)}}>{sorted?"Sort by room number":"Sort by price"}</button>
       <div className="room-list">
         {sortedRooms.map((item) => (
           <div key={item.roomNo} className="room-card">
